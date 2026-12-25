@@ -1,6 +1,6 @@
 # Scene 21 — Ayo, ke PMB Disik! | Rencana storyboard landscape 16:9
 
-Tanggal: 22 Desember 2026 · Alya Kuliah Universe · RobMotion by Ridwan Tamami
+Tanggal: 22 Desember 2026 · Alya Kuliah Universe · Kreator: SYAHRONI WAHYU IRIANANDA
 
 **Status: perencanaan saja. Visual ditahan sampai referensi karakter ditinjau dan kreator menyetujui produksi. Belum ada storyboard bergambar, animatik, atau VO final Scene 21.**
 

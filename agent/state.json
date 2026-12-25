@@ -2,7 +2,7 @@
   "project": "Alya Kuliah Universe",
   "as_of": "2026-12-25",
   "visibility": "public",
-  "source_revision": "d82361bf3bbf513d49449d17d607b3aaca5118db",
+  "source_revision": "d41a042c9641b4bdf484e432ec5735d441219c9d",
   "story_order": [
     "story/001_seri_awal_story_20122026.md",
     "story/002_scene13_story_20122026.md",
@@ -121,5 +121,6 @@
     "operating_contract": ".AGENTS",
     "soul": ".SOUL",
     "memory": ".MEMORY"
-  }
+  },
+  "creator": "SYAHRONI WAHYU IRIANANDA"
 }

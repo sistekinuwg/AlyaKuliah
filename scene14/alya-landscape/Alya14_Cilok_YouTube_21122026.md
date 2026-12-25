@@ -1,5 +1,7 @@
 # Alya Kuliah • Episode 14
 
+Kreator: SYAHRONI WAHYU IRIANANDA
+
 ## Judul
 
 Gara-Gara Antre Cilok, Bestie-ku Akhirnya Jujur… 🥺 | Alya Kuliah Ep. 14

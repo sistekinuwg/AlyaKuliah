@@ -1,6 +1,6 @@
 # Alya Kuliah Universe
 
-**RobMotion by Ridwan Tamami** · Serial animasi fiksi Indonesia–Jawa Timuran di lingkungan FSTI Universitas Widya Gama Malang. Kisah keluarga, persahabatan, kerja, pilihan pendidikan dan masa depan Gen Z.
+**Kreator: SYAHRONI WAHYU IRIANANDA** · Serial animasi fiksi Indonesia–Jawa Timuran di lingkungan FSTI Universitas Widya Gama Malang. Kisah keluarga, persahabatan, kerja, pilihan pendidikan dan masa depan Gen Z.
 
 Dokumentasi produksi publik · diperbarui 25 Desember 2026.
 

@@ -1,6 +1,6 @@
 # Ayo ke PMB — Alya Kuliah Episode 21
 
-RobMotion by Ridwan Tamami · Metadata YouTube · 22 Desember 2026
+Kreator: SYAHRONI WAHYU IRIANANDA · Metadata YouTube · 22 Desember 2026
 
 ## Judul YouTube
 
@@ -40,7 +40,7 @@ https://pmb.widyagama.ac.id/
 
 Alya Kuliah adalah serial animasi fiksi Indonesia bernuansa Jawa Timuran tentang persahabatan, keluarga, dan perjalanan Gen Z menentukan masa depan.
 
-RobMotion by Ridwan Tamami
+Kreator: SYAHRONI WAHYU IRIANANDA
 
 ## Hashtags
 
@@ -48,7 +48,7 @@ RobMotion by Ridwan Tamami
 
 ## Tags YouTube
 
-Alya Kuliah, Alya Kuliah episode 21, Ayo ke PMB, Ayo ke PMB Disik, RobMotion by Ridwan Tamami, Alya dan Rima, POV Alya, drama keluarga, animasi Indonesia, animasi 2D, Roblox style Indonesia, bahasa Jawa Timuran, arek Malang, medhok Malangan, cerita Gen Z, kuliah bareng bestie, bingung pilih jurusan, lulusan SMA SMK MA, penerimaan mahasiswa baru, kuliah di Malang, Universitas Widya Gama Malang, FSTI UWG, Informatika, Bisnis Digital, Sistem dan Teknologi Informasi
+Alya Kuliah, Alya Kuliah episode 21, Ayo ke PMB, Ayo ke PMB Disik, SYAHRONI WAHYU IRIANANDA, Alya dan Rima, POV Alya, drama keluarga, animasi Indonesia, animasi 2D, Roblox style Indonesia, bahasa Jawa Timuran, arek Malang, medhok Malangan, cerita Gen Z, kuliah bareng bestie, bingung pilih jurusan, lulusan SMA SMK MA, penerimaan mahasiswa baru, kuliah di Malang, Universitas Widya Gama Malang, FSTI UWG, Informatika, Bisnis Digital, Sistem dan Teknologi Informasi
 
 ## Komentar tersemat (opsional)
 

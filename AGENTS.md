@@ -1,5 +1,7 @@
 # AGENTS.md — Alya Kuliah Universe
 
+**Kreator: SYAHRONI WAHYU IRIANANDA.**
+
 Panduan untuk semua agen yang mengerjakan repository publik ini. Terakhir diselaraskan: 25 Desember 2026.
 
 ## Mulai di sini
