@@ -7,9 +7,9 @@ Naskah serial dalam bahasa Indonesia dan Jawa Arekan. Nomor produksi tidak selal
 - [Aku Pengen Kuliah Karo Bestie, Ayah Pengen Aku Iso Kuliah](001_seri_awal_story_20122026.md)
 - [Lho… Kok Kowe?!](002_scene13_story_20122026.md)
 - [Cilok Disik, Rek!](003_scene14_v2_story_20122026.md)
-- [Scene 21 — Ayo, ke PMB Disik! (draf lengkap; visual ditahan)](021_scene21_story_20122026.md)
+- [Scene 21 — Ayo, ke PMB Disik! (storyboard sinkron 011 tersedia)](021_scene21_story_20122026.md)
 
-Scene 21 melanjutkan langsung detik terakhir Scene 14 dan berakhir pada pengenalan profil FSTI. Kak Lia diperkenalkan; visual dan audio VO belum diproduksi. Naskah TTS siap salin: [Gemini](../scene21/tts/001_scene21_gemini_tts_21122026.md) · [ElevenLabs](../scene21/tts/002_scene21_elevenlabs_tts_21122026.md). Alternatif narator tunggal Alya: [Gemini](../scene21/tts/003_scene21_alya_pov_gemini_21122026.md) · [ElevenLabs](../scene21/tts/004_scene21_alya_pov_elevenlabs_21122026.md). [Rencana storyboard landscape 16:9](../scene21/landscape/005_scene21_storyboard_landscape_plan_22122026.md) (visual ditahan). Scene 15–20 ditahan dari penayangan; arsip lama bukan urutan tayang aktif.
+Scene 21 melanjutkan langsung detik terakhir Scene 14 dan memuat pengenalan profil FSTI; penutup mengikuti VO versi 011. Kak Lia diperkenalkan; [storyboard sinkron 011 dan rekaman VO asli](../scene21/README.md) tersedia, 156 frame dan 08:45,07. Status tayang belum terverifikasi. Naskah TTS siap salin: [Gemini](../scene21/tts/001_scene21_gemini_tts_21122026.md) · [ElevenLabs](../scene21/tts/002_scene21_elevenlabs_tts_21122026.md). Alternatif narator tunggal Alya: [Gemini](../scene21/tts/003_scene21_alya_pov_gemini_21122026.md) · [ElevenLabs](../scene21/tts/004_scene21_alya_pov_elevenlabs_21122026.md). [Rencana storyboard landscape 16:9](../scene21/landscape/005_scene21_storyboard_landscape_plan_22122026.md) (rencana historis; gunakan versi 011 untuk produksi terkini). Scene 15–20 ditahan dari penayangan; arsip lama bukan urutan tayang aktif.
 
 ## Pengembangan sementara
 

@@ -1,55 +1,71 @@
-# Alya Kuliah
+# Alya Kuliah Universe
 
-[Baca cerita lengkap per seri](story/README.md) · [Panduan agen AI](agent/START_HERE.md)
+**RobMotion by Ridwan Tamami** · Serial animasi fiksi Indonesia–Jawa Timuran di lingkungan FSTI Universitas Widya Gama Malang. Kisah keluarga, persahabatan, kerja, pilihan pendidikan dan masa depan Gen Z.
 
-Serial Alya dan Rima di Universitas Widya Gama Malang. Bahan produksi berbahasa Indonesia dan Jawa Timuran.
+Dokumentasi produksi publik · diperbarui 25 Desember 2026.
 
-**Akses cepat** · [Cerita](story/README.md) · [Dashboard Scene 14](scene14/dashboard/) · [Storyboard 76 shot](scene14/v2/004_scene14_v2_images_19122026.md) · [Klip tanpa audio](awal/klip) · [Inventaris](inventaris.csv) · [Panduan arsip](ASET.md)
+[Urutan cerita](story/README.md) · [Shared universe](universe/README.md) · [Panduan agen](AGENTS.md) · [Status proyek](agent/state.json) · [Metadata YouTube](youtube/001_episode14_21_metadata_22122026.md)
+
+## Episode dan aset siap disunting
+
+| Seri | Aset | Status produksi |
+|---|---|---|
+| [Seri awal](awal/) | Animatik, subtitle, 42 potongan, naskah, paket edit | Arsip produksi |
+| [Scene 13 — Lho, Kok Kowe?!](scene13/) | 15 klip, storyboard, PDF/HTML terpecah | Arsip produksi |
+| [Scene 14 — Cilok Disik, Rek!](scene14/alya-landscape/README.md) | POV Alya, 97 shot, VO 05:42,28, 16:9; PDF/MP4/ZIP terpecah | Paket animatik tersedia |
+| [Scene 14 — Cilok Widya Gama](scene14/alya-landscape/cilok-widya-gama/README.md) | Proyek Remotion, 97 JPG 1920×1080, VO, SRT dan timing | Source tersedia; Remotion belum diuji menurut README paket |
+| [Scene 21 — Ayo ke PMB](scene21/README.md) | Versi 011, 156 JPG 1280×720, 25 fps, VO A–F 08:45,07, timeline | Storyboard sinkron tersedia; MP4 di luar repo |
+| [Scene 22a–22c](story/README.md#pengembangan-sementara) | Konsep sementara | Belum menjadi keputusan rilis |
+
+Ketersediaan aset bukan bukti persetujuan tayang. Scene 15–20 ditahan. Status publikasi belum terverifikasi.
+
+### Akses langsung
+- Scene 14: [dashboard 76 shot](scene14/dashboard/) · [storyboard V2](scene14/v2/004_scene14_v2_images_19122026.md) · [timeline 97 shot](scene14/alya-landscape/Alya14_Landscape.csv) · [Remotion](scene14/alya-landscape/cilok-widya-gama/remotion/).
+- Scene 21: [galeri 156 JPG](scene21/landscape/011/README.md) · [timeline](scene21/landscape/011/Timeline.csv) · [VO asli](scene21/audio/) · [TTS](scene21/tts/) · [thumbnail terbaru 020](scene21/youtube/README.md).
+- Scene 14/21: [metadata YouTube](youtube/001_episode14_21_metadata_22122026.md) · [arahan teknis edit panjang](youtube/021_arahan_teknis_editing_video_panjang_23122026.md).
+
+## Dunia cerita dan identitas
+
+Satu kronologi bersama FSTI UWG, bukan timeline paralel. Scene 14/H0 dan Scene 21 berurutan langsung. Cerita Laras, Bayu, Dimas dan tokoh terkait menggunakan event ID yang sama apabila menggambarkan kejadian yang sama dari POV berbeda. Alya dan Rima adalah calon maba 2026, Dimas kelas XII SMK RPL.
+
+- [Indeks publik shared universe](universe/README.md)
+- [Character Bible](karakter/CHARACTER_BIBLE.md) · [Style Bible](karakter/STYLE_BIBLE_2D_ROBLOX_LOW_SHADOW.md)
+- [Referensi visual kampus UWG](referensi/uwg/) · [lembar karakter](karakter/) · [log aset](log/)
+
+Riwayat keluarga, reveal dan flashback hanya dibuka atas arahan kreator. Dokumen induk privat untuk agen berizin dirujuk dari indeks universe; jangan menyalinnya ke repo publik.
+
+## Struktur proyek
 
 | Folder | Isi |
 |---|---|
-| [Karakter](karakter) | Alya, Rima, Ayah dan Mas Cilok, masing-masing 12 panel |
-| [Seri awal](awal) | Animatik, storyboard, subtitle, naskah dan paket edit |
-| [Audio](audio) | Rekaman AlyaKuliah dan musik instrumental |
-| [Scene 13](scene13) | Pertemuan dengan Rima, 15 klip dalam [1 file Markdown](scene13/Klip_Scene13_20122026.md). Versi PDF sebelumnya di arsip |
-| [Scene 14](scene14) | Cilok disik, Rek! 32 klip dalam [1 file Markdown](scene14/Klip_Scene14_20122026.md). Versi awal dan [versi 76 shot](scene14/v2) |
-| [Thumbnail](thumbnail) | Seri awal, 13, 14 dan varian kampus |
-| [Referensi](referensi) | Foto kampus |
-| [Naskah](naskah) | Dialog dan arahan produksi per adegan |
+| [story/](story/) | Naskah seri, timeline tokoh, konsep dan arsip |
+| [karakter/](karakter/) | Referensi karakter, Bible, varian/sumber |
+| [referensi/](referensi/) | Foto dan ilustrasi kampus, lambang/sumber |
+| [awal/](awal/) · [scene13/](scene13/) · [scene14/](scene14/) · [scene21/](scene21/) | Paket per episode, visual, TTS, VO, timeline dan publikasi |
+| [audio/](audio/) · [naskah/](naskah/) · [thumbnail/](thumbnail/) | Aset dan naskah seri awal |
+| [youtube/](youtube/) | Metadata serta arahan edit video panjang |
+| [universe/](universe/) · [log/](log/) · [agent/](agent/) | Kontinuitas, catatan produksi, panduan AI |
+| [skrip/](skrip/) · [kontrol/](kontrol/) | Otomatisasi produksi dan pratinjau QC |
 
-## Metadata publikasi YouTube
+## Pemulihan dan penyuntingan
 
-- [Episode 14 dan Episode 21 — judul, deskripsi, hashtags, tags, dan komentar tersemat](youtube/001_episode14_21_metadata_22122026.md).
+Klon repo lengkap atau tarik pembaruan:
 
-## Pembaruan produksi dan kontinuitas
+```bash
+git pull origin main
+python gabung.py
+```
 
-- [Scene 21](story/021_scene21_story_20122026.md) adalah kelanjutan langsung Scene 14, tanpa lompatan waktu.
-- [Scene 22a–22c](story/README.md#pengembangan-sementara) adalah konsep sementara; Scene 15–20 ditahan dari urutan tayang.
-- [Scene 14 POV Alya · Landscape 16:9](scene14/alya-landscape/) — animatik 05:42,28, storyboard 97 shot, VO, thumbnail dan metadata YouTube.
-- [Catatan kontinuitas](story/023_scene21_22abc_kontinuitas_20122026.md) dan [status agen](agent/state.json) memuat arahan terbaru.
+`gabung.py` menggabungkan file .part berdasarkan [manifest.json](manifest.json) dan memeriksa SHA-256. Python 3.8+ (Windows: `py gabung.py`); file yang sudah ada dan berbeda tidak ditimpa. Untuk Scene 21, ekstrak ZIP 011 dan buka Storyboard.html sesuai [panduan](scene21/README.md). Untuk Scene 14 Remotion, ikuti README paket; render baru tidak diasumsikan ada.
 
-## Memulihkan file besar
+[ASET.md](ASET.md) · [inventaris.csv](inventaris.csv) · `python pulihkan.py` (Python 3.9+) adalah mekanisme pemulihan workspace lama berdasarkan 432 jalur yang tercatat, bukan indeks lengkap aset yang ditambahkan sesudahnya. Untuk aset terbaru, gunakan folder episode dan README masing-masing. Siapkan ruang lebih untuk file yang digabung dan diekstrak.
 
-Unduh seluruh repo dan ekstrak ZIP GitHub atau lakukan git clone. Dari direktori utama, jalankan `python gabung.py` (Windows juga bisa memakai `py gabung.py`). Gunakan Python 3.8 atau lebih baru. Skrip memeriksa SHA-256 setiap bagian dan hasil akhir dengan [manifest](manifest.json). Tidak perlu paket tambahan. File yang sudah ada dan berbeda tidak ditimpa.
+## Handoff agentic AI
 
-Hasilnya adalah video `awal/Alya_Sinkron.mp4`, PDF dan HTML Scene 13, dua revisi PDF sebelumnya, serta `scene14/v2/Scene14_v2.pdf`. Bagian .part tidak dapat diputar sendiri.
+- [AGENTS.md](AGENTS.md): instruksi kerja dan batas persetujuan.
+- [.AGENTS](.AGENTS): operating contract.
+- [.SOUL](.SOUL): identitas dan prinsip kreatif.
+- [.MEMORY](.MEMORY): memori publik dan referensi terbaru.
+- [agent/START_HERE.md](agent/START_HERE.md): urutan baca; [state.json](agent/state.json): status terstruktur.
 
-## Aset siap pakai
-
-- [Scene 14 V2](scene14/v2) memuat delapan dokumen produksi, 76 PNG per shot dan empat lembar storyboard. Nomor shot menghubungkan [dialog](scene14/v2/001_scene14_v2_dialog_19122026.md), [TTS](scene14/v2/002_scene14_v2_tts_19122026.md), [ilustrasi](scene14/v2/004_scene14_v2_images_19122026.md) dan [video](scene14/v2/005_scene14_v2_video_19122026.md).
-- [Scene 13](scene13/Scene13.zip) dan [Scene 14 awal](scene14/Produksi14.zip) menyediakan ilustrasi per panel dan prompt. Durasi keduanya masih berupa rancangan.
-- [Materi edit awal](awal/Alya_Edit.zip) dan [timeline sinkron](awal/Alya_Timeline.zip) berisi panel, naskah, audio dan subtitle. Untuk 42 potongan visual, ikuti urutan dalam [daftar klip](awal/klip/list) dan [timeline](awal/Timeline.csv).
-- [Skrip produksi](skrip) dan [pratinjau pemeriksaan](kontrol) disimpan terpisah dari hasil akhir.
-
-## Memulihkan seluruh workspace produksi
-
-Jalankan `python pulihkan.py` dari salinan lengkap repo dengan Python 3.9 atau lebih baru. Di Windows bisa memakai `py pulihkan.py`. Skrip ini juga menjalankan penggabungan file besar. Siapkan sekitar 1,5 GB ruang kosong setelah mengunduh repo.
-
-Hasil tersedia di `hasil_workspace/`. Skrip memverifikasi 432 jalur terhadap [inventaris](inventaris.csv), termasuk salinan identik dan file perantara. Jika suatu file lokal sudah berubah, proses berhenti untuk melindungi perubahan Anda. Lihat [panduan arsip](ASET.md).
-
-## Scene 21
-
-[Storyboard dan VO A–F](scene21/README.md) · Versi 011, 156 potongan visual, 08:45,07.
-
-## Shared Universe · 24 Desember 2026
-Satu kronologi bersama FSTI UWG, bukan timeline paralel. Scene 14 Bayu/Alya/Rima adalah H0 yang sama; Scene 21 langsung setelahnya. Laras, Bayu, Dimas dan tokoh terkait memiliki cerita masing-masing. Alya/Rima calon maba 2026; Dimas kelas XII SMK RPL. Gunakan satu event ID dan POV yang sesuai. Penonton hanya mengetahui info yang sudah ditayangkan; Scene 15–20 tetap ditahan, Scene 22a–22c placeholder. Riwayat orang tua dan reveal terkait tidak untuk publikasi sebelum persetujuan kreator. Dokumen induk tersedia dalam repository produksi privat bagi agent berizin ([indeks shared universe](https://github.com/sistekinuwg/micro-drama-fsti-uwg/blob/main/universe/README.md)); jangan menyalin arsip privat ke repo ini. Status VO/visual lama tidak berubah.
+Verifikasi panduan dengan `sha256sum -c agent/SHA256SUMS`. Jangan mengubah status tayang, kanon, atau approval tanpa bukti/arahan kreator.

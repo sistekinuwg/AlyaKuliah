@@ -1,4 +1,19 @@
-# Public-safe memory
-Scene14 → Scene21; Ayah's slip establishes acknowledgement of knowing Mama Rima, not the explanation. Held 15–20 and placeholders 22a-c remain unchanged. Alya/Rima are prospective students; Dimas class XII. No private secret reconstruction. Consult agent/state.json for actual delivery evidence, not old draft metadata.
-## Shared Universe · 24 Desember 2026
-Satu kronologi bersama FSTI UWG, bukan timeline paralel. Scene 14 Bayu/Alya/Rima adalah H0 yang sama; Scene 21 langsung setelahnya. Laras, Bayu, Dimas dan tokoh terkait memiliki cerita masing-masing. Alya/Rima calon maba 2026; Dimas kelas XII SMK RPL. Gunakan satu event ID dan POV yang sesuai. Penonton hanya mengetahui info yang sudah ditayangkan; Scene 15–20 tetap ditahan, Scene 22a–22c placeholder. Riwayat orang tua dan reveal terkait tidak untuk publikasi sebelum persetujuan kreator. Dokumen induk tersedia dalam repository produksi privat bagi agent berizin ([indeks shared universe](https://github.com/sistekinuwg/micro-drama-fsti-uwg/blob/main/universe/README.md)); jangan menyalin arsip privat ke repo ini. Status VO/visual lama tidak berubah.
+# Public-safe project memory
+
+Terakhir diaudit 25 Desember 2026. Memori kerja publik, bukan arsip seluruh rahasia kreator. Status terstruktur: [agent/state.json](agent/state.json).
+
+## Kontinuitas
+- Scene 14/H0 → Scene 21 tanpa lompatan waktu. Alya dan Rima calon maba 2026; Dimas kelas XII SMK RPL. Shared universe mencakup cerita Laras, Bayu, Dimas dan tokoh terkait dengan event ID bersama.
+- Scene 21: Ayah mengelak ketika ditanya, lalu mengarahkan Alya dan Rima ke PMB; bertemu Kak Lia dan mengenal pilihan prodi FSTI. Jangan menjelaskan asal hubungan keluarga atau membuka flashback.
+- Scene 15–20 tetap ditahan dari penayangan. 22a–22c masih draf/placeholder. Status tayang belum terverifikasi. Aset yang ada tidak sama dengan izin rilis.
+- [Indeks publik universe](universe/README.md) menunjuk dokumen induk berizin. Tidak menyalin rahasia maupun arsip privat.
+
+## Aset produksi terverifikasi keberadaannya
+- **Scene 14:** [paket POV 97 shot](scene14/alya-landscape/README.md), VO Epic 05:42,28, timeline dan PDF/MP4/ZIP terpecah; [paket Remotion dan caption](scene14/alya-landscape/cilok-widya-gama/README.md) 1920×1080, 97 JPG, SRT, VO, source project; Remotion belum diuji menurut README paket.
+- **Scene 21:** [011](scene21/README.md), 156 JPG landscape 1280×720, 25 fps, VO asli 08:45,07 dan timeline; [galeri](scene21/landscape/011/README.md), [audio](scene21/audio/), [TTS 006–008](scene21/tts/). MP4 di luar repo menurut README. Jangan pakai rencana 005 sebagai status akhir.
+- **Publikasi:** [metadata gabungan 14/21](youtube/001_episode14_21_metadata_22122026.md), [thumbnail Scene 21 versi 020](scene21/youtube/README.md), [arahan edit panjang](youtube/021_arahan_teknis_editing_video_panjang_23122026.md).
+- **Referensi:** [Character Bible](karakter/CHARACTER_BIBLE.md), [Style Bible](karakter/STYLE_BIBLE_2D_ROBLOX_LOW_SHADOW.md), [referensi UWG](referensi/uwg/). Aset Laras/Kevin dan Vida tersedia; status approval tiap varian harus mengikuti sumbernya. Kak Lia belum memiliki desain mandiri yang disetujui/tercatat.
+- **Penyimpanan:** [panduan aset](ASET.md), [manifest](manifest.json), `gabung.py` untuk pecahan. `inventaris.csv` dan `pulihkan.py` adalah mekanisme pemulihan inventaris lama, bukan indeks seluruh file terkini.
+
+## Preferensi produksi
+Bahasa Arekan natural; landscape 16:9; ritme shot berbasis VO; BGM 25–30% dan SFX 40–50% sebagai titik awal mixing; tanpa hard text pada master baru. Versi caption dan thumbnail terpisah. Semua plot twist menunggu izin kreator.

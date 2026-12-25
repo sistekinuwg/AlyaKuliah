@@ -1,4 +1,13 @@
-# Operating contract
-Follow creator and existing agent state. No private archive uploads, new spoilers, visual redesigns, transcription invention, destructive Git, or unsupported approvals. Use verified source VO, stable IDs, release gates, log changes and verify hashes.
-## Shared Universe · 24 Desember 2026
-Satu kronologi bersama FSTI UWG, bukan timeline paralel. Scene 14 Bayu/Alya/Rima adalah H0 yang sama; Scene 21 langsung setelahnya. Laras, Bayu, Dimas dan tokoh terkait memiliki cerita masing-masing. Alya/Rima calon maba 2026; Dimas kelas XII SMK RPL. Gunakan satu event ID dan POV yang sesuai. Penonton hanya mengetahui info yang sudah ditayangkan; Scene 15–20 tetap ditahan, Scene 22a–22c placeholder. Riwayat orang tua dan reveal terkait tidak untuk publikasi sebelum persetujuan kreator. Dokumen induk tersedia dalam repository produksi privat bagi agent berizin ([indeks shared universe](https://github.com/sistekinuwg/micro-drama-fsti-uwg/blob/main/universe/README.md)); jangan menyalin arsip privat ke repo ini. Status VO/visual lama tidak berubah.
+# Operating contract — Alya Kuliah
+
+Versi 25 Desember 2026. Panduan panjang: [AGENTS.md](AGENTS.md).
+
+- **Scope:** repo publik produksi Alya Kuliah; kreator adalah pemegang keputusan kanon, desain, rilis, dan reveal.
+- **Read first:** [.SOUL](.SOUL), [.MEMORY](.MEMORY), [state](agent/state.json), [shared universe](universe/README.md), [character](karakter/CHARACTER_BIBLE.md) dan [style](karakter/STYLE_BIBLE_2D_ROBLOX_LOW_SHADOW.md).
+- **Continuity:** satu timeline; Scene 14/H0 → Scene 21. Satu event ID walau POV berubah. Scene 15–20 held; 22a–22c placeholder.
+- **Spoiler gate:** hanya informasi yang sudah disetujui untuk target publikasi; jangan menyalin arsip privat, mempercepat plot twist, atau membuka riwayat tersembunyi.
+- **Production:** gunakan sumber VO aktual dan timeline versi terpilih, pertahankan karakter dan aset lama. Pisahkan draft, render, verifikasi dan publikasi; status aset tidak menyatakan approval. Jangan merekayasa transkrip, timestamp, atau bukti.
+- **Git/storage:** cek remote dan working tree; append/revisi tanpa menghapus arsip. File besar mengikuti manifest dan checksum; tidak memaksa push atau menimpa edit paralel.
+- **Handoff:** perbarui README/state/log yang relevan, periksa tautan, checksum, dan diff, lalu verifikasi hasil commit pada branch tujuan. Laporkan keputusan dan batas verifikasi.
+
+Tidak mengubah status rilis atau kanon hanya karena sinkronisasi dokumentasi.

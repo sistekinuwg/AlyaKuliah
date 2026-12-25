@@ -1,8 +1,8 @@
 {
   "project": "Alya Kuliah Universe",
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-25",
   "visibility": "public",
-  "source_revision": "aff37a128ea29fa5fb9d84fbee2a462b04852c14",
+  "source_revision": "d82361bf3bbf513d49449d17d607b3aaca5118db",
   "story_order": [
     "story/001_seri_awal_story_20122026.md",
     "story/002_scene13_story_20122026.md",
@@ -25,7 +25,7 @@
     "22b",
     "22c"
   ],
-  "last_draft": "Scene 21: naskah POV Alya siap TTS dan rencana storyboard landscape 16:9 tersimpan; audio dan visual belum diproduksi.",
+  "last_draft": "Dokumentasi publik diperbarui; Scene 21 A–F storyboard sinkron 011 tersedia (156 frame dan VO asli). Rilis tetap belum terverifikasi.",
   "release_status": "unverified",
   "disclosure_policy": "Tidak ada flashback atau pengungkapan rahasia tanpa izin terpisah kreator; berikan petunjuk kecil secara bertahap.",
   "private_archive_included": false,
@@ -44,25 +44,25 @@
   ],
   "landscape_plan": "scene14/alya-landscape/027_scene14_alya_landscape_progres_20122026.md",
   "continuity_update": "story/023_scene21_22abc_kontinuitas_20122026.md",
-  "scene21_visual_status": "held_pending_reference_review",
+  "scene21_visual_status": "storyboard_011_available_final_release_unverified",
   "scene21_new_character": {
     "name": "Amelia (Kak Lia)",
     "role": "Petugas PMB",
-    "visual_design": "not established",
+    "visual_design": "no_standalone_approved_design_recorded",
     "voice_design": "draft"
   },
   "scene21_tts": {
-    "status": "scripts_ready_audio_not_generated",
+    "status": "legacy_multicharacter_scripts_ready",
     "files": [
       "scene21/tts/001_scene21_gemini_tts_21122026.md",
       "scene21/tts/002_scene21_elevenlabs_tts_21122026.md"
     ],
     "turns": 32,
     "ending": "FSTI profile",
-    "visual_status": "held"
+    "visual_status": "historical_draft"
   },
   "scene21_pov_tts": {
-    "status": "scripts_ready_audio_not_generated",
+    "status": "earlier_pov_scripts_preserved_newer_006_008_and_recorded_vo_available",
     "files": [
       "scene21/tts/003_scene21_alya_pov_gemini_21122026.md",
       "scene21/tts/004_scene21_alya_pov_elevenlabs_21122026.md"
@@ -70,7 +70,7 @@
     "words": 500,
     "mode": "Alya single narrator",
     "ending": "FSTI profile",
-    "visual_status": "held",
+    "visual_status": "superseded_by_011_production",
     "revision": "natural Arekan"
   },
   "scene21_landscape": {
@@ -83,7 +83,17 @@
     "aspect_ratio": "16:9",
     "fps": 25,
     "audio_seconds": 525.07,
-    "mp4_in_repo": false
+    "mp4_in_repo": false,
+    "frames": "scene21/landscape/011/Frames/",
+    "gallery": "scene21/landscape/011/README.md",
+    "latest_tts": [
+      "scene21/tts/006_scene21_ayo_ke_pmb_alya_gemini_22122026.md",
+      "scene21/tts/007_scene21_style_voice_over_karakter_22122026.md",
+      "scene21/tts/008_scene21A_ayah_kok_nyelimur_gemini_22122026.md"
+    ],
+    "vo_directory": "scene21/audio/",
+    "youtube": "scene21/youtube/README.md",
+    "thumbnail": "scene21/youtube/020_Ayo_ke_PMB_UWG.png"
   },
   "shared_universe": {
     "as_of": "2026-12-24",
@@ -93,5 +103,23 @@
     "anchor": "Scene14/H0",
     "production_status_unchanged": true,
     "private_archive_included": false
+  },
+  "scene14_landscape": {
+    "status": "animatic_package_available",
+    "file": "scene14/alya-landscape/README.md",
+    "shots": 97,
+    "aspect_ratio": "16:9",
+    "fps": 25,
+    "audio_seconds": 342.28,
+    "remotion": "scene14/alya-landscape/cilok-widya-gama/README.md",
+    "remotion_status": "source_available_not_run_as_documented"
+  },
+  "youtube_metadata": "youtube/001_episode14_21_metadata_22122026.md",
+  "agent_docs": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "operating_contract": ".AGENTS",
+    "soul": ".SOUL",
+    "memory": ".MEMORY"
   }
 }
