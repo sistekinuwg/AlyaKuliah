@@ -1,6 +1,6 @@
 # Public-safe project memory
 
-Terakhir diaudit 25 Desember 2026. Memori kerja publik, bukan arsip seluruh rahasia kreator. Status terstruktur: [agent/state.json](agent/state.json).
+Terakhir diaudit 30 Desember 2026. Memori kerja publik, bukan arsip seluruh rahasia kreator. Status terstruktur: [agent/state.json](agent/state.json).
 
 ## Identitas
 - Kreator Alya Kuliah Universe: **SYAHRONI WAHYU IRIANANDA**.
@@ -17,6 +17,8 @@ Terakhir diaudit 25 Desember 2026. Memori kerja publik, bukan arsip seluruh raha
 - **Publikasi:** [metadata gabungan 14/21](youtube/001_episode14_21_metadata_22122026.md), [thumbnail Scene 21 versi 020](scene21/youtube/README.md), [arahan edit panjang](youtube/021_arahan_teknis_editing_video_panjang_23122026.md).
 - **Referensi:** [Character Bible](karakter/CHARACTER_BIBLE.md), [Style Bible](karakter/STYLE_BIBLE_2D_ROBLOX_LOW_SHADOW.md), [referensi UWG](referensi/uwg/). Aset Laras/Kevin dan Vida tersedia; status approval tiap varian harus mengikuti sumbernya. Kak Lia belum memiliki desain mandiri yang disetujui/tercatat.
 - **Penyimpanan:** [panduan aset](ASET.md), [manifest](manifest.json), `gabung.py` untuk pecahan. `inventaris.csv` dan `pulihkan.py` adalah mekanisme pemulihan inventaris lama, bukan indeks seluruh file terkini.
+
+- **Backup master:** keputusan kreator 30 Desember 2026: video final dan VO besar disimpan di Google Drive privat. Folder `Alya Kuliah Universe — Aset Produksi`; [indeks aset](agent/DRIVE_ASSETS.md) mencatat 10 file yang telah diverifikasi nama/ukurannya. GitHub menyimpan source project, naskah, timeline dan indeks; tidak menghapus aset lama.
 
 ## Preferensi produksi
 Bahasa Arekan natural; landscape 16:9; ritme shot berbasis VO; BGM 25–30% dan SFX 40–50% sebagai titik awal mixing; tanpa hard text pada master baru. Versi caption dan thumbnail terpisah. Semua plot twist menunggu izin kreator.

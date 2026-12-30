@@ -2,7 +2,7 @@
 
 **Kreator: SYAHRONI WAHYU IRIANANDA.**
 
-Panduan untuk semua agen yang mengerjakan repository publik ini. Terakhir diselaraskan: 25 Desember 2026.
+Panduan untuk semua agen yang mengerjakan repository publik ini. Terakhir diselaraskan: 30 Desember 2026.
 
 ## Mulai di sini
 1. Baca [README](README.md), [operating contract](.AGENTS), [creative charter](.SOUL), [memori publik](.MEMORY), dan [agent/START_HERE.md](agent/START_HERE.md).
@@ -16,6 +16,8 @@ Panduan untuk semua agen yang mengerjakan repository publik ini. Terakhir disela
 - Pertahankan identitas, kostum, proporsi, suara dan lingkungan dari referensi yang ada. Tidak membuat desain karakter baru atau menetapkan persetujuan yang tidak tercatat.
 - VO rekaman final menjadi sumber timing; naskah lama bukan bukti audio final. Gunakan versi 011 untuk Scene 21 A–F, dan paket 97 shot untuk Scene 14. BGM/SFX terpisah; subtitle sebagai aset terpisah kecuali varian yang diminta.
 - Jangan melakukan operasi Git destruktif, menghapus arsip, menimpa pekerjaan kreator, atau mengunggah MP4/arsip privat tanpa arahan. Pakai perubahan kecil, cek diff, verifikasi tautan dan checksum jika berubah.
+
+- Master MP4 dan VO WAV/MP3 baru disimpan ke Google Drive privat; gunakan [panduan dan indeks backup](agent/DRIVE_ASSETS.md). Perbarui indeks setelah memverifikasi unggahan. Jangan hapus salinan historis atau mengubah izin sharing tanpa persetujuan kreator.
 
 ## Selesaikan pekerjaan
 Catat perubahan nyata dan batasannya di [state.json](agent/state.json), README yang relevan serta log bila diperlukan. Jangan menganggap aset tersedia berarti sudah disetujui atau tayang. Periksa `sha256sum -c agent/SHA256SUMS` sebelum menyimpan; perbarui checksum untuk file yang diedit.

@@ -1,8 +1,8 @@
 {
   "project": "Alya Kuliah Universe",
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-30",
   "visibility": "public",
-  "source_revision": "d41a042c9641b4bdf484e432ec5735d441219c9d",
+  "source_revision": "b63e958d783c841ead67167ec8b5d42bffbfdb69",
   "story_order": [
     "story/001_seri_awal_story_20122026.md",
     "story/002_scene13_story_20122026.md",
@@ -122,5 +122,21 @@
     "soul": ".SOUL",
     "memory": ".MEMORY"
   },
-  "creator": "SYAHRONI WAHYU IRIANANDA"
+  "creator": "SYAHRONI WAHYU IRIANANDA",
+  "storage_policy": {
+    "decided_at": "2026-12-30",
+    "master_video": "google_drive_private",
+    "voice_over": "google_drive_private",
+    "folder_name": "Alya Kuliah Universe — Aset Produksi",
+    "subfolders": [
+      "01_VIDEO_FINAL",
+      "02_VOICE_OVER"
+    ],
+    "index": "agent/DRIVE_ASSETS.md",
+    "backup_files": 10,
+    "backup_bytes": 142014774,
+    "verification": "post_upload_name_size; source_sha256",
+    "existing_copies_retained": true,
+    "sharing_unchanged": true
+  }
 }

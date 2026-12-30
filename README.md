@@ -2,7 +2,7 @@
 
 **Kreator: SYAHRONI WAHYU IRIANANDA** · Serial animasi fiksi Indonesia–Jawa Timuran di lingkungan FSTI Universitas Widya Gama Malang. Kisah keluarga, persahabatan, kerja, pilihan pendidikan dan masa depan Gen Z.
 
-Dokumentasi produksi publik · diperbarui 25 Desember 2026.
+Dokumentasi produksi publik · diperbarui 30 Desember 2026.
 
 [Urutan cerita](story/README.md) · [Shared universe](universe/README.md) · [Panduan agen](AGENTS.md) · [Status proyek](agent/state.json) · [Metadata YouTube](youtube/001_episode14_21_metadata_22122026.md)
 
@@ -46,6 +46,10 @@ Riwayat keluarga, reveal dan flashback hanya dibuka atas arahan kreator. Dokumen
 | [youtube/](youtube/) | Metadata serta arahan edit video panjang |
 | [universe/](universe/) · [log/](log/) · [agent/](agent/) | Kontinuitas, catatan produksi, panduan AI |
 | [skrip/](skrip/) · [kontrol/](kontrol/) | Otomatisasi produksi dan pratinjau QC |
+
+## Penyimpanan master video dan voice-over
+
+**Google Drive** adalah tujuan utama hasil video final dan VO besar: folder privat `Alya Kuliah Universe — Aset Produksi` dengan subfolder `01_VIDEO_FINAL` dan `02_VOICE_OVER`. [Panduan dan indeks backup](agent/DRIVE_ASSETS.md) memuat verifikasi nama, ukuran, dan checksum. Akses hanya melalui akun yang berizin; salinan GitHub lama tetap dipertahankan. GitHub tetap menjadi sumber utama naskah, source project, timeline, dokumentasi dan kontinuitas.
 
 ## Pemulihan dan penyuntingan
 
